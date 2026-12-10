@@ -170,6 +170,7 @@ has_children: true
 | ---- | ------ |
 | [Wayle](https://wayle.app/) | [GitHub](https://github.com/wayle-rs/wayle) |
 | wayle-services | [GitHub](https://github.com/wayle-rs/wayle-services) |
+| [Relm4](https://relm4.org/) | [GitHub](https://github.com/Relm4/relm4) |
 
 
 
@@ -179,8 +180,8 @@ has_children: true
 | Link | GitHub |
 | ---- | ------ |
 | [OkShell](https://johnoberhauser.github.io/OkShell/) | [GitHub](https://github.com/JohnOberhauser/OkShell) |
-| [Relm4](https://relm4.org/) | [GitHub](https://github.com/Relm4/relm4) |
 | wayle-services | [GitHub](https://github.com/wayle-rs/wayle-services) |
+| [Relm4](https://relm4.org/) | [GitHub](https://github.com/Relm4/relm4) |
 
 
 
