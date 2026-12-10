@@ -127,6 +127,7 @@ has_children: true
 | ---- | ------ |
 | [Astal](https://aylur.github.io/astal/) | [GitHub](https://github.com/aylur/astal) |
 | Morghulis | [GitHub](https://github.com/ARKye03/morghulis) |
+| [Blueprint](https://gnome.pages.gitlab.gnome.org/blueprint-compiler/) | [GitLab](https://gitlab.gnome.org/GNOME/blueprint-compiler |
 
 
 
