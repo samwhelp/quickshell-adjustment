@@ -101,6 +101,7 @@ has_children: true
 * [Astal/AGS](#astalags)
 * [Noctalia](#noctalia)
 * [Fabric](#fabric)
+* [Wayle](#wayle)
 * [OkShell](#okshell)
 
 
@@ -159,6 +160,16 @@ has_children: true
 | ---- |
 | [Fabric](https://wiki.ffpy.org/) |
 | GitHub / Fabric-Development / [fabric](https://github.com/Fabric-Development/fabric) |
+
+
+
+
+### Wayle
+
+| Link | GitHub |
+| ---- | ------ |
+| [Wayle](https://wayle.app/) | [GitHub](https://github.com/wayle-rs/wayle) |
+| wayle-services | [GitHub](https://github.com/wayle-rs/wayle-services) |
 
 
 
