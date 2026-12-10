@@ -10,7 +10,7 @@ has_children: true
 
 
 
-## 主題
+## Subject
 
 * [Quick Shell](#quick-shell)
 * [Use Cases](#use-cases)
@@ -98,19 +98,44 @@ has_children: true
 
 > Hyprland Wiki / Useful utilities / Status bars / [Widget systems](https://wiki.hypr.land/useful-utilities/status-bars/#widget-systems)
 
-* [AGS/Astal](#agsastal)
+* [Astal/AGS](#astalags)
 * [Noctalia](#noctalia)
 * [Fabric](#fabric)
 
 
 
 
-### AGS/Astal
+### Astal/AGS
 
 | Link | GitHub |
 | ---- | ------ |
-| [AGS](https://aylur.github.io/ags/) | [GitHub](https://github.com/aylur/ags) |
 | [Astal](https://aylur.github.io/astal/) | [GitHub](https://github.com/aylur/astal) |
+| [AGS](https://aylur.github.io/ags/) | [GitHub](https://github.com/aylur/ags) |
+
+
+| Link | GitHub |
+| ---- | ------ |
+| [Delta Shell](https://sinomor.github.io/delta-shell-docs/) | [GitHub](https://github.com/Sinomor/delta-shell) |
+
+
+
+
+### Astal/Morghulis
+
+| Link | GitHub |
+| ---- | ------ |
+| [Astal](https://aylur.github.io/astal/) | [GitHub](https://github.com/aylur/astal) |
+| Morghulis | [GitHub](https://github.com/ARKye03/morghulis) |
+
+
+
+
+### Astal/Kompass
+
+| Link | GitHub |
+| ---- | ------ |
+| [Astal](https://aylur.github.io/astal/) | [GitHub](https://github.com/aylur/astal) |
+| Kompass | [GitHub](https://github.com/kotontrion/kompass) |
 
 
 
