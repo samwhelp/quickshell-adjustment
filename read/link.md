@@ -111,6 +111,7 @@ has_children: true
 | ---- | ------ |
 | [Astal](https://aylur.github.io/astal/) | [GitHub](https://github.com/aylur/astal) |
 | [AGS](https://aylur.github.io/ags/) | [GitHub](https://github.com/aylur/ags) |
+| [Gnim](https://www.gnimjs.dev/) | [GitHub](https://github.com/Aylur/gnim) |
 
 
 | Link | GitHub |
