@@ -146,20 +146,23 @@ has_children: true
 
 ## Noctalia
 
-| Link |
-| ---- |
-| [Noctalia](https://noctalia.dev/) |
-| GitHub / noctalia-dev / [noctalia](https://github.com/noctalia-dev/noctalia) |
+| Link | GitHub |
+| ---- | ------ |
+| [Noctalia](https://noctalia.dev/) | [GitHub](https://github.com/noctalia-dev/noctalia) |
+
+
+| Link | GitHub |
+| ---- | ------ |
+| Shelly | [GitHub](https://github.com/sandipsky/shelly) |
 
 
 
 
 ## Fabric
 
-| Link |
-| ---- |
-| [Fabric](https://wiki.ffpy.org/) |
-| GitHub / Fabric-Development / [fabric](https://github.com/Fabric-Development/fabric) |
+| Link | GitHub |
+| ---- | ------ |
+| [Fabric](https://wiki.ffpy.org/) | [GitHub](https://github.com/Fabric-Development/fabric) |
 
 
 
