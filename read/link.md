@@ -37,6 +37,7 @@ has_children: true
 * [Omarchy](#omarchy)
 * [Caelestia Shell](#caelestia-shell)
 * [DankMaterialShell](#dankmaterialshell-dms)
+* [x-shell](#x-shell)
 
 
 
@@ -90,6 +91,15 @@ has_children: true
 | ---- |
 | [Dank Linux](https://danklinux.com/) |
 | GitHub / [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) |
+
+
+
+
+### x-shell
+
+| Link |
+| ---- |
+| [x-shell](https://github.com/shinkuan/x-shell) |
 
 
 
