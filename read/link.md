@@ -35,7 +35,8 @@ has_children: true
 * [ML4W](#ml4w)
 * [MainstreamOS](#mainstreamos)
 * [Omarchy](#omarchy)
-* [Caelestia Shell](#caelestia-shell)
+* [Caelestia](#caelestia)
+* [Ambxst](#ambxst)
 * [DankMaterialShell](#dankmaterialshell-dms)
 * [x-shell](#x-shell)
 
@@ -73,7 +74,7 @@ has_children: true
 
 
 
-## Caelestia Shell
+## Caelestia
 
 | Link |
 | ---- |
@@ -81,6 +82,20 @@ has_children: true
 | GitHub / caelestia-dots / [shell](https://github.com/caelestia-dots/shell) |
 | GitHub / caelestia-dots / [caelestia](https://github.com/caelestia-dots/caelestia) |
 | GitHub / caelestia-dots / [cli](https://github.com/caelestia-dots/cli) |
+
+
+| Link |
+| ---- |
+| GitHub / caelestia-kde / [cli](https://github.com/caelestia-kde/caelestia) |
+
+
+
+
+## Ambxst
+
+| Link |
+| ---- |
+| [Ambxst](https://github.com/Axenide/Ambxst) |
 
 
 
